@@ -50,13 +50,15 @@ export function visitLine(data: unknown): VisitLine | null {
     const target = text(d.target, 100, HOST);
     if (!target) return null;
     const section = text(d.section, 40, SECTION);
+    const ref = text(d.ref, 40, REF);
     return {
       severity: "INFO",
-      message: `visit click ${target}`,
+      message: `visit click ${target}${ref ? ` ref=${ref}` : ""}`,
       event: "click",
       visit,
       path,
       target,
+      ...(ref && { ref }),
       ...(section && { section }),
     };
   }

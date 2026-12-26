@@ -22,6 +22,13 @@ describe("visitLine", () => {
     expect(line).not.toHaveProperty("ip");
   });
 
+  it("tags a click with the visit's ref", () => {
+    expect(visitLine({ type: "click", visit, path: "/", target: "github.com", ref: "affirm" })).toMatchObject({
+      message: "visit click github.com ref=affirm",
+      ref: "affirm",
+    });
+  });
+
   it("rejects malformed events", () => {
     expect(visitLine(null)).toBeNull();
     expect(visitLine({ type: "view", visit: "short", path: "/" })).toBeNull();

@@ -22,6 +22,7 @@ export interface ClickEvent {
   path: string;
   target: string;
   section?: string;
+  ref?: string;
 }
 
 export type VisitEvent = ViewEvent | ClickEvent;
@@ -128,6 +129,7 @@ export function startVisits(): void {
       const click: ClickEvent = { type: "click", visit, path: location.pathname, target };
       const section = link.closest("section[id]")?.id;
       if (section) click.section = section.slice(0, 40);
+      if (ref) click.ref = ref;
       send(click);
     },
     { capture: true },
