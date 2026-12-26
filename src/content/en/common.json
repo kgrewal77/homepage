@@ -1,0 +1,31 @@
+{
+  "siteTitle": "Kabir Grewal",
+  "routes": {
+    "home": ""
+  },
+  "meta": {
+    "title": "Kabir Grewal: Senior Software Engineer",
+    "description": "Senior software engineer and tech lead with 9+ years building production systems in regulated, high-velocity environments. TypeScript, React, Node.js, micro frontends and accessibility. Open to remote roles in Canada and the US."
+  },
+  "loading": "Loading",
+  "skipLink": "Skip to content",
+  "nav": {
+    "label": "Sections",
+    "about": "About",
+    "projects": "Projects",
+    "experience": "Experience",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "mode": {
+    "toDark": "Switch to dark mode",
+    "toLight": "Switch to light mode"
+  },
+  "error": {
+    "title": "Something went wrong.",
+    "body": "Reload the page to try again.",
+    "reload": "Reload"
+  },
+  "externalLink": "(opens in a new tab)",
+  "footer": "© {year} Kabir Grewal"
+}

@@ -1,0 +1,176 @@
+{
+  "hero": {
+    "eyebrow": "Senior Software Engineer · Tech Lead",
+    "name": "Kabir Grewal",
+    "tagline": "I lead teams that ship dependable, accessible web products in regulated, fast-moving environments.",
+    "availability": "Open to senior and lead roles, remote in Canada or the US.",
+    "ctaPrimary": "Get in touch",
+    "ctaSecondary": "See my projects"
+  },
+  "about": {
+    "heading": "About",
+    "paragraphs": [
+      "I'm a senior engineer and technical lead with 9+ years building and shipping production systems. Right now I lead a major Medicaid implementation at CVS Aetna, which takes opinionated technical direction, high delivery throughput and a steady hand balancing client requirements against aggressive deadlines.",
+      "I'm good at scoping ambiguous work, simplifying architecture so releases stop tripping over each other, mentoring engineers, and partnering cross-functionally from requirements through production. I'm strongest in TypeScript and React, and I'm eager to deepen my impact across full-stack systems and the infrastructure under them."
+    ]
+  },
+  "projects": {
+    "heading": "Projects",
+    "intro": "Things I've built at work and on my own.",
+    "items": [
+      {
+        "name": "Aetna Medicare Direct",
+        "description": "Part of the healthcare search and enrollment platform I lead at CVS Aetna, where people compare and enroll in plans. Built with React and TypeScript as micro frontends, held to strict accessibility standards, and shipped through CI/CD in a highly regulated environment.",
+        "tags": [
+          "React",
+          "TypeScript",
+          "Micro frontends",
+          "Accessibility"
+        ],
+        "url": "https://health.aetna.com/ahpublic/medicare-direct",
+        "linkLabel": "Visit Medicare Direct",
+        "status": "Built at CVS Aetna"
+      },
+      {
+        "name": "Beethoven",
+        "description": "Second-monitor music content themed around Beethoven's nine symphonies, made to keep playing on a spare screen while you work. Built with React 19, TypeScript and Tailwind, pre-rendered for search, and shipped through a GitHub Actions CI/CD pipeline that lints, tests and deploys to Cloud Run on every push.",
+        "tags": [
+          "React",
+          "TypeScript",
+          "Vite",
+          "GitHub Actions",
+          "Cloud Run"
+        ],
+        "url": "https://beethoven.storygrapher.app/",
+        "linkLabel": "Visit Beethoven",
+        "status": ""
+      }
+    ]
+  },
+  "experience": {
+    "heading": "Experience",
+    "items": [
+      {
+        "role": "Senior Software Engineer / Team Lead",
+        "company": "CVS Aetna",
+        "dates": "Sept 2021 – Present",
+        "summary": "Technical lead on a healthcare search and enrollment platform in a highly regulated environment, including a major public-sector client implementation.",
+        "points": [
+          "Plan complex features end to end, balancing product needs, capacity and deliberate tech-debt choices so the team moves faster with confidence.",
+          "Drove the move to micro frontends to simplify the system and cut release dependencies across teams, then taught and maintained the pattern.",
+          "Own production readiness: CI/CD deployments, hotfixes, observability and incident response when delivery pressure is highest.",
+          "Clarify requirements, surface trade-offs, unblock dependent work and head off risks across teams.",
+          "Mentor engineers through design feedback and code review, and build consensus on practical quality standards.",
+          "Fixed accessibility defects for major client audits, protecting compliance, launch readiness and equitable access."
+        ]
+      },
+      {
+        "role": "Senior Analyst",
+        "company": "Deloitte",
+        "dates": "Sept 2019 – Sept 2021",
+        "summary": "Data ETL and reporting for hardware test results.",
+        "points": [
+          "Built, operated and debugged pipelines aggregating data from enterprise systems (Octane, Jira and others) into a reporting platform.",
+          "Integrated client tools over REST APIs, including custom data uploads and client-driven debugging.",
+          "Onboarded new teams onto the platform and resolved production issues live.",
+          "Evolved a pass-through warehouse into a historical metrics store for executive quarterly reviews."
+        ]
+      },
+      {
+        "role": "Co-op (work-study)",
+        "company": "Bank of America, Viryl Technologies, Bonfire, CGI",
+        "dates": "During university",
+        "summary": "Two years of work terms, from startups to mid-size consultancies to a large financial institution.",
+        "points": [
+          "Picked up new stacks quickly on short delivery cycles.",
+          "Maintained a message-queue event-streaming service, similar to Kafka.",
+          "Automated new-developer environment setup to cut onboarding time."
+        ]
+      }
+    ]
+  },
+  "skills": {
+    "heading": "Skills",
+    "groups": [
+      {
+        "name": "Languages & frameworks",
+        "items": [
+          "TypeScript",
+          "React",
+          "Redux Toolkit",
+          "Node.js",
+          "GraphQL",
+          "REST",
+          "Python",
+          "SQL"
+        ]
+      },
+      {
+        "name": "Quality & delivery",
+        "items": [
+          "Accessibility (WCAG)",
+          "Playwright",
+          "Jest / RTL",
+          "Micro frontends",
+          "New Relic",
+          "Agile / Kanban"
+        ]
+      },
+      {
+        "name": "Cloud & CI/CD",
+        "items": [
+          "AWS (S3, Lambda)",
+          "Docker",
+          "GitHub Actions",
+          "CircleCI"
+        ]
+      },
+      {
+        "name": "AI tooling",
+        "items": [
+          "Claude",
+          "Cursor",
+          "Windsurf",
+          "Skill authoring"
+        ]
+      },
+      {
+        "name": "Leadership",
+        "items": [
+          "Planning & estimation",
+          "Mentoring & review",
+          "Technical communication",
+          "Cross-functional coordination",
+          "Hiring & interviewing"
+        ]
+      }
+    ]
+  },
+  "education": {
+    "heading": "Education",
+    "school": "University of Waterloo",
+    "degree": "Computer Science, Political Science minor",
+    "dates": "2019"
+  },
+  "contact": {
+    "heading": "Contact",
+    "body": "The fastest way to reach me is email. I'm happy to talk about senior and lead engineering roles.",
+    "links": [
+      {
+        "label": "Email",
+        "value": "kgrewal7777@gmail.com",
+        "url": "mailto:kgrewal7777@gmail.com"
+      },
+      {
+        "label": "LinkedIn",
+        "value": "kabir-grewal-9b8b8a10a",
+        "url": "https://www.linkedin.com/in/kabir-grewal-9b8b8a10a/"
+      },
+      {
+        "label": "GitHub",
+        "value": "kgrewal77",
+        "url": "https://github.com/kgrewal77"
+      }
+    ]
+  }
+}

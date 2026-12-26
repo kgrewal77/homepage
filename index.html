@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <!--seo-head-->
+    <script>
+      (function () {
+        var root = document.documentElement;
+        root.dataset.loading = "";
+        var mode = null;
+        try { mode = localStorage.getItem("mode"); } catch (e) {}
+        if (mode !== "light" && mode !== "dark") {
+          mode = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        }
+        root.dataset.mode = mode;
+        var scheme = document.querySelector('meta[name="color-scheme"]');
+        if (scheme) scheme.setAttribute("content", mode === "dark" ? "dark" : "only light");
+        var theme = document.querySelector('meta[name="theme-color"]');
+        if (theme) theme.setAttribute("content", mode === "dark" ? "#0e1116" : "#f7f5f0");
+        // Fail-safe: if the app never starts, show the pre-rendered text.
+        setTimeout(function () { delete root.dataset.loading; }, 10000);
+      })();
+    </script>
+    <style>
+      html[data-loading] #root { visibility: hidden; }
+      html[data-loading] body::after {
+        content: "";
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        width: 2rem;
+        height: 2rem;
+        margin: -1rem 0 0 -1rem;
+        border: 2px solid rgba(127, 127, 127, 0.3);
+        border-top-color: #7cc4a4;
+        border-radius: 50%;
+        animation: boot-spin 0.8s linear infinite;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html[data-loading] body::after { animation-duration: 3s; }
+      }
+      @keyframes boot-spin { to { transform: rotate(360deg); } }
+    </style>
+    <!--noscript-->
+  </head>
+  <body>
+    <div id="root"><!--prerender--></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

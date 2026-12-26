@@ -1,0 +1,10 @@
+node_modules
+dist
+.git
+.github
+*.local
+.env*
+*.tsbuildinfo
+Dockerfile
+.dockerignore
+**/__tests__
