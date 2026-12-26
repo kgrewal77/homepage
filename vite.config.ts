@@ -11,6 +11,7 @@ import { PAGES, pathFor, type Page } from "./src/helpers/routes.ts";
 import { seoHead, sitemapXml } from "./src/helpers/seo.ts";
 import { DEFAULT_LANG } from "./src/helpers/site.ts";
 import { clientLog } from "./server/clientLog.ts";
+import { visitLog } from "./server/visitLog.ts";
 import { precompress } from "./server/compression.ts";
 import { inlineScriptHashes, securityHeaders } from "./server/securityHeaders.ts";
 
@@ -91,6 +92,7 @@ function apiPlugin(): Plugin {
     name: "api",
     configureServer: (s) => {
       s.middlewares.use(clientLog());
+      s.middlewares.use(visitLog());
     },
     configurePreviewServer: (s) => {
       const cspFile = join(s.config.build.outDir, "csp.json");
@@ -101,6 +103,7 @@ function apiPlugin(): Plugin {
         next();
       });
       s.middlewares.use(clientLog());
+      s.middlewares.use(visitLog());
     },
   };
 }

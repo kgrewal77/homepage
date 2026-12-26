@@ -9,6 +9,7 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { contentFor, pickLang } from "./helpers/content.ts";
 import { installErrorReporting } from "./helpers/errorReporting.ts";
+import { startVisits } from "./helpers/visits.ts";
 import App from "./views/App.tsx";
 import ErrorBoundary from "./views/ErrorBoundary.tsx";
 import Ready from "./views/Ready.tsx";
@@ -27,3 +28,5 @@ createRoot(document.getElementById("root")!).render(
     <Ready />
   </StrictMode>,
 );
+
+startVisits();

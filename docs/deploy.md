@@ -83,3 +83,32 @@ Browser error reports (`POST /api/log`) are written as `ERROR` lines:
 ```sh
 gcloud logging read 'resource.type="cloud_run_revision" AND jsonPayload.message:"client "' --limit 50
 ```
+
+## Visits and link clicks
+
+The site counts page views and outbound/email link clicks itself (no
+third-party service, no cookies, no IP addresses). Each event is one `INFO`
+line from `POST /api/visit`; see `src/helpers/visits.ts` and
+`server/visitLog.ts`.
+
+Tag links you share with `?ref=<label>`, for example
+`https://kabirgrewal.dev/?ref=linkedin` or `?ref=affirm`. Labels are
+lower-cased and limited to letters, digits, `-` and `_`. The tag is passed on
+to the Beethoven link (falling back to `?ref=portfolio`), then removed from
+the address bar.
+
+```sh
+# Page views in the last 7 days, by ref tag
+gcloud logging read 'resource.type="cloud_run_revision" AND jsonPayload.event="view"' \
+  --freshness=7d --format='value(jsonPayload.ref)' | sort | uniq -c | sort -rn
+
+# Link clicks in the last 7 days, by target
+gcloud logging read 'resource.type="cloud_run_revision" AND jsonPayload.event="click"' \
+  --freshness=7d --format='value(jsonPayload.target)' | sort | uniq -c | sort -rn
+
+# Everything for one tag (views and the clicks in those visits share a "visit" id)
+gcloud logging read 'resource.type="cloud_run_revision" AND jsonPayload.ref="linkedin"' --freshness=30d
+```
+
+Blank lines in the first count are visits with no tag. Cloud Logging keeps
+these lines for 30 days by default.

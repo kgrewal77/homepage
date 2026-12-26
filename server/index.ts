@@ -3,6 +3,7 @@ import { createServer, type IncomingMessage, type ServerResponse } from "node:ht
 import { extname, join, normalize, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { clientLog } from "./clientLog.ts";
+import { visitLog } from "./visitLog.ts";
 import { acceptedEncodings, COMPRESSIBLE } from "./compression.ts";
 import type { Middleware } from "./http.ts";
 import { securityHeaders } from "./securityHeaders.ts";
@@ -90,7 +91,7 @@ function serveStatic(req: IncomingMessage, res: ServerResponse) {
   res.end(req.method === "HEAD" ? undefined : data);
 }
 
-const middlewares: Middleware[] = [clientLog()];
+const middlewares: Middleware[] = [clientLog(), visitLog()];
 
 const server = createServer((req, res) => {
   for (const [k, v] of Object.entries(HEADERS)) res.setHeader(k, v);

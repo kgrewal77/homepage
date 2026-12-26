@@ -3,6 +3,7 @@
 import type enCommon from "../content/en/common.json";
 import type enHome from "../content/en/home.json";
 import { escapeHtml as e } from "./html.ts";
+import { DEFAULT_PASS_REF, withRefParam } from "./ref.ts";
 
 type Common = typeof enCommon;
 type Home = typeof enHome;
@@ -36,7 +37,7 @@ ${section(
     .map(
       (p) =>
         `<article class="mt-4"><h3 class="text-lg font-semibold">${e(p.name)}</h3><p>${e(p.description)}</p>${
-          p.url ? `<p>${link(p.url, p.linkLabel)}</p>` : p.status ? `<p class="text-muted">${e(p.status)}</p>` : ""
+          p.url ? `<p>${link(p.passRef ? withRefParam(p.url, DEFAULT_PASS_REF) : p.url, p.linkLabel)}</p>` : p.status ? `<p class="text-muted">${e(p.status)}</p>` : ""
         }</article>`,
     )
     .join(""),

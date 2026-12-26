@@ -29,7 +29,8 @@
         ],
         "url": "https://health.aetna.com/ahpublic/medicare-direct",
         "linkLabel": "Visit Medicare Direct",
-        "status": "Built at CVS Aetna"
+        "status": "Built at CVS Aetna",
+        "passRef": false
       },
       {
         "name": "Beethoven",
@@ -43,7 +44,8 @@
         ],
         "url": "https://beethoven.storygrapher.app/",
         "linkLabel": "Visit Beethoven",
-        "status": ""
+        "status": "",
+        "passRef": true
       }
     ]
   },

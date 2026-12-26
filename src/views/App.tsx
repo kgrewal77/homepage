@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import type { Content } from "../helpers/content.ts";
 import { format } from "../helpers/html.ts";
+import { passRefLink } from "../helpers/visits.ts";
 import { useMode } from "../hooks/useMode.ts";
 import ModeToggle from "./ModeToggle.tsx";
 
@@ -147,7 +148,7 @@ export default function App({ content }: Props) {
                 </ul>
                 {p.url && (
                   <ExternalLink
-                    href={p.url}
+                    href={p.passRef ? passRefLink(p.url) : p.url}
                     newTab={common.externalLink}
                     className="mt-5 self-start font-medium text-accent underline-offset-4 hover:underline"
                   >
@@ -231,7 +232,8 @@ export default function App({ content }: Props) {
       </main>
 
       <footer className="mx-auto max-w-5xl px-6 py-10 text-sm text-muted">
-        {format(common.footer, { year: YEAR })}
+        <p>{format(common.footer, { year: YEAR })}</p>
+        <p className="mt-2">{common.privacy}</p>
       </footer>
     </>
   );

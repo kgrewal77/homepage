@@ -28,6 +28,12 @@ All the words on the page are in `src/content/en/`:
 Add a project by adding an entry to `home.projects.items`. Leave `url` empty
 and set `status` (for example "In progress") for one with no public link yet.
 
+## Visit tracking
+
+Share links tagged with `?ref=<label>` (for example `?ref=linkedin`) to see
+where visits come from. Page views and link clicks are logged without cookies;
+see "Visits and link clicks" in [`docs/deploy.md`](docs/deploy.md) to read them.
+
 ## Deploy
 
 See [`docs/deploy.md`](docs/deploy.md). The link-preview image is
