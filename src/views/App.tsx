@@ -97,10 +97,6 @@ export default function App({ content }: Props) {
             {home.hero.name}
           </h1>
           <p className="mt-6 max-w-2xl text-xl leading-relaxed text-text md:text-2xl">{home.hero.tagline}</p>
-          <p className="mt-4 flex items-center gap-2 text-muted">
-            <span aria-hidden="true" className="inline-block size-2 rounded-full bg-accent" />
-            {home.hero.availability}
-          </p>
           <div className="mt-10 flex flex-wrap gap-3">
             <a
               href="#contact"

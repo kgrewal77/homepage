@@ -24,7 +24,6 @@ export function prerenderHome(common: Common, home: Home): string {
 <p class="text-sm text-muted">${e(h.hero.eyebrow)}</p>
 <h1 class="font-serif text-5xl">${e(common.siteTitle)}</h1>
 <p class="mt-4 text-lg">${e(h.hero.tagline)}</p>
-<p class="mt-2 text-muted">${e(h.hero.availability)}</p>
 ${section(
   "about",
   h.about.heading,

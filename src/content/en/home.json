@@ -3,7 +3,6 @@
     "eyebrow": "Senior Software Engineer · Tech Lead",
     "name": "Kabir Grewal",
     "tagline": "I lead teams that ship dependable, accessible web products in regulated, fast-moving environments.",
-    "availability": "Open to senior and lead roles, remote in Canada or the US.",
     "ctaPrimary": "Get in touch",
     "ctaSecondary": "See my projects"
   },
@@ -156,7 +155,7 @@
   },
   "contact": {
     "heading": "Contact",
-    "body": "The fastest way to reach me is email. I'm happy to talk about senior and lead engineering roles.",
+    "body": "The fastest way to reach me is email.",
     "links": [
       {
         "label": "Email",
